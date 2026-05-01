@@ -1,0 +1,74 @@
+[
+    {
+        "id": "1",
+        "name": "T-Shirt Dakar Casual",
+        "price": 12500,
+        "image": "images/product-1.jpg",
+        "rating": 4.5,
+        "category": "vêtements",
+        "description": "T-shirt en coton bio avec imprimé Dakar Store. Confortable et tendance."
+    },
+    {
+        "id": "2",
+        "name": "Robe Africaine Élégance",
+        "price": 35000,
+        "image": "images/product-2.jpg",
+        "rating": 5,
+        "category": "vêtements",
+        "description": "Robe en tissu wax haute qualité, parfaite pour les cérémonies."
+    },
+    {
+        "id": "3",
+        "name": "Boucles d'oreilles Waist",
+        "price": 8500,
+        "image": "images/product-3.jpg",
+        "rating": 4,
+        "category": "accessoires",
+        "description": "Boucles d'oreilles artisanales en perles de couleur."
+    },
+    {
+        "id": "4",
+        "name": "Sac à main Baobab",
+        "price": 22500,
+        "image": "images/product-4.jpg",
+        "rating": 4.5,
+        "category": "accessoires",
+        "description": "Sac en cuir végétal, motif baobab, fabrication locale."
+    },
+    {
+        "id": "5",
+        "name": "Chaussures Teranga",
+        "price": 28500,
+        "image": "images/product-5.jpg",
+        "rating": 4,
+        "category": "chaussures",
+        "description": "Baskets confortables avec motifs inspirés du Sénégal."
+    },
+    {
+        "id": "6",
+        "name": "Montre Dakar Time",
+        "price": 45000,
+        "image": "images/product-6.jpg",
+        "rating": 4.5,
+        "category": "accessoires",
+        "description": "Montre élégante avec cadran aux couleurs du Sénégal."
+    },
+    {
+        "id": "7",
+        "name": "Pagne Tissé Main",
+        "price": 18500,
+        "image": "images/product-7.jpg",
+        "rating": 5,
+        "category": "tissus",
+        "description": "Pagne traditionnel tissé à la main par des artisans locaux."
+    },
+    {
+        "id": "8",
+        "name": "Chemise Dakar Chic",
+        "price": 29500,
+        "image": "images/product-8.jpg",
+        "rating": 4.5,
+        "category": "vêtements",
+        "description": "Chemise casual chic, parfaite pour le travail ou les sorties."
+    }
+]
